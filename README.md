@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rohan-rusho&style=for-the-badge&color=0D1117&labelColor=21262D&label=PROFILE+VIEWS" alt="GitHub profile views" />
+  <img src="https://komarev.com/ghpvc/?username=rohan-rusho&style=for-the-badge&color=3c2ea8&labelColor=21262D&label=PROFILE+VIEWS" alt="GitHub profile views" />
 </p>
 
 <p align="center">
@@ -134,6 +134,10 @@ CGPA: **3.69 / 4.00**
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=rohan-rusho&theme=react&background=1F222E&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&hide_border=true" alt="GitHub contribution streak statistics" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rohan-rusho&bg_color=0d1117&color=ffffff&line=3c2ea8&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Graph" alt="GitHub contribution graph" />
 </p>
 
 ## 🤝 Let's Connect
