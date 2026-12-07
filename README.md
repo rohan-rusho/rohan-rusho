@@ -137,7 +137,7 @@ CGPA: **3.69 / 4.00**
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rohan-rusho&bg_color=0d1117&color=ffffff&line=3c2ea8&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Graph" alt="GitHub contribution graph" />
+  <img src="https://ghchart.rshah.org/3c2ea8/rohan-rusho" alt="GitHub contribution graph" />
 </p>
 
 ## 🤝 Let's Connect
