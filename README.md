@@ -69,7 +69,7 @@ flowchart LR
 | Project | What it does | Stack | Links |
 | --- | --- | --- | --- |
 | **Speed** | LAN file and media server with resumable chunked uploads and media streaming | Node.js · Express · FFmpeg | [Source](https://github.com/rohan-rusho/speed) |
-| **CVora** | Resume studio with 108 templates, ATS checking, cover letters, and cloud sync | JavaScript · Supabase | [Live](https://rohan-rusho.github.io/cvora-resume-studio/) · [Source](https://rohan-rusho/cvora-resume-studio) |
+| **CVora** | Resume studio with 108 templates, ATS checking, cover letters, and cloud sync | JavaScript · Supabase | [Live](https://rohan-rusho.github.io/cvora-resume-studio/) · [Source](https://github.com/rohan-rusho/cvora-resume-studio) |
 | **RequestLab** | API workbench for REST requests, authentication, environments, collections, and WebSockets | JavaScript | [Live](https://rohan-rusho.github.io/requestlab-api-workbench/) · [Source](https://github.com/rohan-rusho/requestlab-api-workbench) |
 | **DevFolio CMS** | Portfolio content manager with an admin dashboard, JSON import/export, and cloud sync | JavaScript · Supabase | [Live](https://rohan-rusho.github.io/devfolio-content-studio/) · [Source](https://github.com/rohan-rusho/devfolio-content-studio) |
 | **Mister Download Manager** | Open-source contribution delivering steady 250 ms live progress updates | Rust | [Pull request #1441](https://github.com/rohan-rusho/misterdownloadmanager/pull/1441) |
