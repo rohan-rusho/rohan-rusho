@@ -22,6 +22,10 @@
 </p>
 
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rohan-rusho&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS" alt="GitHub profile views" />
+</p>
+
+<p align="center">
   <strong>Software Engineer (Android) at ATI Limited</strong><br />
   Building and maintaining enterprise mobile applications—and resolving reported issues—that support more than <strong>35,000 people every day</strong>.
 </p>
@@ -39,6 +43,28 @@ I am an Android-focused software engineer working across **Java, Kotlin, Jetpack
     <td align="center"><strong>1,600+</strong><br />Public repositories</td>
   </tr>
 </table>
+
+## 🗺️ What I Build
+
+```mermaid
+flowchart LR
+    ME([Mobile &amp; Software Engineering])
+    ME --> ANDROID[Android Applications]
+    ME --> FLUTTER[Cross-platform Apps]
+    ME --> WEB[Web Projects]
+
+    ANDROID --> ATECH[Kotlin · Java · Jetpack Compose]
+    ANDROID --> FIELD[Tour planning · Attendance<br/>Shift scheduling · Prescription capture]
+    FLUTTER --> FTECH[Flutter]
+    FLUTTER --> POS[Pharmacy POS]
+    WEB --> WTECH[JavaScript · React · Node.js]
+    WEB --> TOOLS[Productivity · API tools · Portfolio tools]
+
+    classDef root fill:#00D9FF,stroke:#00D9FF,color:#101820,stroke-width:2px;
+    classDef branch fill:#17212B,stroke:#00D9FF,color:#F0F6FC,stroke-width:1.5px;
+    class ME root;
+    class ANDROID,FLUTTER,WEB,ATECH,FIELD,FTECH,POS,WTECH,TOOLS branch;
+```
 
 ## 🔄 Issue Resolution & Maintenance
 
@@ -71,7 +97,7 @@ flowchart LR
 | **Speed** | LAN file and media server with resumable chunked uploads and media streaming | Node.js · Express · FFmpeg | [Source](https://github.com/rohan-rusho/speed) |
 | **CVora** | Resume studio with 108 templates, ATS checking, cover letters, and cloud sync | JavaScript · Supabase | [Live](https://rohan-rusho.github.io/cvora-resume-studio/) · [Source](https://github.com/rohan-rusho/cvora-resume-studio) |
 | **RequestLab** | API workbench for REST requests, authentication, environments, collections, and WebSockets | JavaScript | [Live](https://rohan-rusho.github.io/requestlab-api-workbench/) · [Source](https://github.com/rohan-rusho/requestlab-api-workbench) |
-| **DevFolio CMS** | Portfolio content manager with an admin dashboard, JSON import/export, and cloud sync | JavaScript · Supabase | [Live](https://rohan-rusho.github.io/devfolio-content-studio/) · [Source](https://github.com/rohan-rusho/devfolio-content-studio) |
+| **DevFolio CMS** | Portfolio content manager with an admin dashboard, JSON import/export, and cloud sync | JavaScript · Supabase | [Live](https://rohan-rusho.github.io/devfolio-content-studio/) · [Source](https://rohan-rusho/devfolio-content-studio/) |
 | **Mister Download Manager** | Open-source contribution delivering steady 250 ms live progress updates | Rust | [Pull request #1441](https://github.com/rohan-rusho/misterdownloadmanager/pull/1441) |
 | **RandomMeet** | Random chat application with games and watch-together rooms | React · Vite · Supabase | [Live](https://mingle-match-play.lovable.app/) |
 | **Toaster Roaster** | Roast-joke generator with heat levels, a daily roast, and multi-round battles | HTML · CSS · JavaScript | [Live](https://rohan-rusho.github.io/toaster_roaster/) · [Source](https://github.com/rohan-rusho/toaster_roaster) |
