@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=650&height=45&lines=Android+Engineer+%7C+Kotlin+%26+Java;Jetpack+Compose+%7C+Flutter;Building+mobile+products+with+real-world+impact" alt="Animated introduction: Android Engineer, Kotlin and Java, Jetpack Compose and Flutter" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=720&height=45&lines=Android+Engineer+%7C+Kotlin+%26+Java;Jetpack+Compose+%7C+Flutter;Building%2C+maintaining%2C+and+improving+mobile+apps;Investigating+issues+and+shipping+reliable+fixes" alt="Animated introduction: Android engineering, mobile technologies, app maintenance, and issue resolution" />
 </p>
 
 <p align="center">
@@ -23,22 +23,38 @@
 
 <p align="center">
   <strong>Software Engineer (Android) at ATI Limited</strong><br />
-  Building enterprise mobile applications serving more than <strong>35,000 people every day</strong>.
+  Building and maintaining enterprise mobile applications—and resolving reported issues—that support more than <strong>35,000 people every day</strong>.
 </p>
 
 ---
 
 ## 👋 Profile
 
-I am an Android-focused software engineer working across **Java, Kotlin, Jetpack Compose, and Flutter**. At ATI Limited, I contribute to mobile products for field operations—including tour planning, attendance, shift scheduling, and prescription capture—and to a Flutter-based pharmacy POS system. I also build and maintain public projects spanning mobile and web development.
+I am an Android-focused software engineer working across **Java, Kotlin, Jetpack Compose, and Flutter**. At ATI Limited, my work includes building and maintaining field applications, investigating issues reported by users, and delivering fixes to keep essential workflows running. These products support tour planning, attendance, shift scheduling, and prescription capture, alongside a Flutter-based pharmacy POS system. I also build and maintain public projects across mobile and web development.
 
 <table>
   <tr>
-    <td align="center"><strong>35,000+</strong><br />Daily field users</td>
-    <td align="center"><strong>Android &amp; Flutter</strong><br />Mobile product development</td>
+    <td align="center"><strong>35,000+</strong><br />Daily field users supported</td>
+    <td align="center"><strong>Build · Maintain · Improve</strong><br />Mobile product lifecycle</td>
     <td align="center"><strong>1,600+</strong><br />Public repositories</td>
   </tr>
 </table>
+
+## 🔄 Issue Resolution & Maintenance
+
+I take reported issues through a practical support cycle: understand the report, investigate and reproduce the behavior, implement a fix, then verify and maintain the application.
+
+```mermaid
+flowchart LR
+    A[Issue reported] --> B[Investigate and reproduce]
+    B --> C[Implement a fix]
+    C --> D[Verify the change]
+    D --> E[Release and maintain]
+    E -. Feedback .-> A
+
+    classDef step fill:#101820,stroke:#00D9FF,color:#F0F6FC,stroke-width:2px;
+    class A,B,C,D,E step;
+```
 
 ## 🧰 Technologies
 
@@ -55,7 +71,7 @@ I am an Android-focused software engineer working across **Java, Kotlin, Jetpack
 | **Speed** | LAN file and media server with resumable chunked uploads and media streaming | Node.js · Express · FFmpeg | [Source](https://github.com/rohan-rusho/speed) |
 | **CVora** | Resume studio with 108 templates, ATS checking, cover letters, and cloud sync | JavaScript · Supabase | [Live](https://rohan-rusho.github.io/cvora-resume-studio/) · [Source](https://github.com/rohan-rusho/cvora-resume-studio) |
 | **RequestLab** | API workbench for REST requests, authentication, environments, collections, and WebSockets | JavaScript | [Live](https://rohan-rusho.github.io/requestlab-api-workbench/) · [Source](https://github.com/rohan-rusho/requestlab-api-workbench) |
-| **DevFolio CMS** | Portfolio content manager with an admin dashboard, JSON import/export, and cloud sync | JavaScript · Supabase | [Live](https://rohan-rusho.github.io/devfolio-content-studio/) · [Source](https://github.com/rohan-rusho/devfolio-content-studio) |
+| **DevFolio CMS** | Portfolio content manager with an admin dashboard, JSON import/export, and cloud sync | JavaScript · Supabase | [Live](https://rohan-rusho.github.io/devfolio-content-studio/) · [Source](https://rohan-rusho.github.io/devfolio-content-studio/) |
 | **Mister Download Manager** | Open-source contribution delivering steady 250 ms live progress updates | Rust | [Pull request #1441](https://github.com/rohan-rusho/misterdownloadmanager/pull/1441) |
 | **RandomMeet** | Random chat application with games and watch-together rooms | React · Vite · Supabase | [Live](https://mingle-match-play.lovable.app/) |
 | **Toaster Roaster** | Roast-joke generator with heat levels, a daily roast, and multi-round battles | HTML · CSS · JavaScript | [Live](https://rohan-rusho.github.io/toaster_roaster/) · [Source](https://github.com/rohan-rusho/toaster_roaster) |
@@ -67,9 +83,10 @@ I am an Android-focused software engineer working across **Java, Kotlin, Jetpack
 ### Software Engineer (Android) · ATI Limited
 **November 2026 – Present · Dhaka, Bangladesh**
 
-- Contribute to enterprise field applications serving more than 35,000 users daily.
-- Product areas include tour planning, attendance, shift scheduling, and prescription capture.
-- Also contribute to a Flutter-based pharmacy POS system; joined as a Trainee from July to August 2026.
+- Build and maintain enterprise Android applications supporting more than 35,000 field users daily.
+- Investigate reported issues, reproduce problems, and deliver fixes to support reliable day-to-day use.
+- Work on tour planning, attendance, shift scheduling, and prescription capture workflows.
+- Contribute to a Flutter-based pharmacy POS system; joined as a Trainee from July to August 2026.
 
 ### Freelance Developer · Android and Web
 **January 2022 – Present**
@@ -99,4 +116,8 @@ Interested in Android development, mobile products, or collaboration? Visit my *
 
 <p align="center">
   <sub>Built and maintained by <a href="https://rusho.me/"><strong>MD Rohan Islam</strong></a></sub>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&customColorList=6,12,20,24,30&section=footer&animation=fadeIn" alt="Animated footer banner" />
 </p>
