@@ -6,7 +6,7 @@
 <!-- Hero Banner -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&customColorList=6,12,20,24,30&text=MD%20ROHAN%20ISLAM&fontColor=FFFFFF&fontSize=62&fontAlign=50&fontAlignY=35&desc=Software%20Engineer%20(Android)%20%40%20ATI%20Limited%20%7C%20Java%20%26%20Kotlin%20%7C%20Jetpack%20Compose&descAlign=50&descAlignY=55&descSize=18&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&customColorList=6,12,20,24,30&text=MD%20ROHAN%20ISLAM&fontColor=FFFFFF&fontSize=62&fontAlign=50&fontAlignY=35&desc=Software%20Engineer%20(Android)%20%40%20ATI%20Limited%20%7C%20Java%20and%20Kotlin%20%7C%20Jetpack%20Compose&descAlign=50&descAlignY=55&descSize=18&animation=fadeIn"
     alt="MD Rohan Islam"
   />
 </p>
@@ -63,15 +63,15 @@ Java, Kotlin, Jetpack Compose and Flutter. 1,600+ public repositories on GitHub.
 
 ## Selected Work
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [Speed](https://github.com/rohan-rusho/speed) | Premium LAN file and media server, with chunked resumable uploads and media streaming | Node.js, Express, FFmpeg |
-| [CVora](https://rohan-rusho.github.io/cvora-resume-studio/) | Professional resume studio: 108 templates, ATS checker, cover letters, cloud sync | HTML, CSS, JavaScript, Supabase |
-| [RequestLab](https://rohan-rusho.github.io/requestlab-api-workbench/) | API testing workbench: REST builder, auth, environments, WebSocket tester | HTML, CSS, JavaScript |
-| [DevFolio CMS](https://rohan-rusho.github.io/devfolio-content-studio/) | Portfolio CMS with an admin dashboard and cloud sync | HTML, CSS, JavaScript, Supabase |
-| [Mister Download Manager](https://github.com/rohan-rusho/misterdownloadmanager/pull/1441) | Open-source contributor: steady 250 ms live-update fix (PR #1441) | Rust |
-| [RandomMeet](https://mingle-match-play.lovable.app/) | Random chat with games and watch-together rooms | React, Vite, Supabase |
-| [Toaster Roaster](https://rohan-rusho.github.io/toaster_roaster/) | Premium roast joke generator with battles and favourites | HTML, CSS, JavaScript |
+| Project | Description | Stack | Links |
+| --- | --- | --- | --- |
+| [Speed](https://github.com/rohan-rusho/speed) | LAN file and media server for home networks, with chunked uploads that pause, cancel and resume, plus fast streaming | Node.js, Express, FFmpeg | [Code](https://github.com/rohan-rusho/speed) |
+| [CVora](https://rohan-rusho.github.io/cvora-resume-studio/) | Professional resume studio with 108 templates, ATS checker, cover letters and cloud sync | HTML, CSS, JavaScript, Supabase | [Live](https://rohan-rusho.github.io/cvora-resume-studio/) · [Code](https://github.com/rohan-rusho/cvora-resume-studio) |
+| [RequestLab](https://rohan-rusho.github.io/requestlab-api-workbench/) | API testing workbench with a REST builder, auth, environments, collections and a WebSocket tester | HTML, CSS, JavaScript | [Live](https://rohan-rusho.github.io/requestlab-api-workbench/) · [Code](https://github.com/rohan-rusho/requestlab-api-workbench) |
+| [DevFolio CMS](https://rohan-rusho.github.io/devfolio-content-studio/) | Portfolio content manager with an admin dashboard, JSON import and export, and cloud sync | HTML, CSS, JavaScript, Supabase | [Live](https://rohan-rusho.github.io/devfolio-content-studio/) · [Code](https://github.com/rohan-rusho/devfolio-content-studio) |
+| [Mister Download Manager](https://github.com/rohan-rusho/misterdownloadmanager/pull/1441) | Open-source contribution to a Rust download manager: steady 250 ms live progress updates (PR #1441) | Rust | [PR](https://github.com/rohan-rusho/misterdownloadmanager/pull/1441) · [Code](https://github.com/rohan-rusho/misterdownloadmanager) |
+| [RandomMeet](https://mingle-match-play.lovable.app/) | Random chat app with games and watch-together rooms | React, Vite, Supabase | [Live](https://mingle-match-play.lovable.app/) |
+| [Toaster Roaster](https://rohan-rusho.github.io/toaster_roaster/) | Roast joke generator with heat levels, a daily roast and three-round battles | HTML, CSS, JavaScript | [Live](https://rohan-rusho.github.io/toaster_roaster/) · [Code](https://github.com/rohan-rusho/toaster_roaster) |
 
 <div align="center">
   <a href="https://github.com/rohan-rusho?tab=repositories">
