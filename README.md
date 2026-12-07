@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rohan-rusho&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS" alt="GitHub profile views" />
+  <img src="https://komarev.com/ghpvc/?username=rohan-rusho&style=for-the-badge&color=0D1117&labelColor=21262D&label=PROFILE+VIEWS" alt="GitHub profile views" />
 </p>
 
 <p align="center">
@@ -60,8 +60,8 @@ flowchart LR
     WEB --> WTECH[JavaScript · React · Node.js]
     WEB --> TOOLS[Productivity · API tools · Portfolio tools]
 
-    classDef root fill:#00D9FF,stroke:#00D9FF,color:#101820,stroke-width:2px;
-    classDef branch fill:#17212B,stroke:#00D9FF,color:#F0F6FC,stroke-width:1.5px;
+    classDef root fill:#0D1117,stroke:#00D9FF,color:#FFFFFF,stroke-width:2px;
+    classDef branch fill:#161B22,stroke:#00D9FF,color:#FFFFFF,stroke-width:1.5px;
     class ME root;
     class ANDROID,FLUTTER,WEB,ATECH,FIELD,FTECH,POS,WTECH,TOOLS branch;
 ```
@@ -78,7 +78,7 @@ flowchart LR
     D --> E[Release and maintain]
     E -. Feedback .-> A
 
-    classDef step fill:#101820,stroke:#00D9FF,color:#F0F6FC,stroke-width:2px;
+    classDef step fill:#0D1117,stroke:#00D9FF,color:#FFFFFF,stroke-width:2px;
     class A,B,C,D,E step;
 ```
 
